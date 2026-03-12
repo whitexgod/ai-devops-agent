@@ -1,4 +1,4 @@
-*.env
+# *.env
 **/node_modules/
 /logs
 .DS_Store
@@ -7,4 +7,4 @@
 **/dist/
 **/build/
 **/coverage/
-.env.*
+# .env.*
